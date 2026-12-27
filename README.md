@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2469-convert-the-temperature](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [3894-traffic-signal-color](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
