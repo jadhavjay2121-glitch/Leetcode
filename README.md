@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3894-traffic-signal-color](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
