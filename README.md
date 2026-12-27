@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
+| [1952-three-divisors](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1952-three-divisors/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2469-convert-the-temperature](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
@@ -258,5 +259,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1952-three-divisors](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1952-three-divisors/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1952-three-divisors/) | Easy |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1952-three-divisors/) | Easy |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1952-three-divisors/) | Easy |
 <!---LeetCode Topics End-->
