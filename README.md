@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [1848-minimum-distance-to-the-target-element](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
