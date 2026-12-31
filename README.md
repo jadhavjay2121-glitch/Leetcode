@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0264-ugly-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0507-perfect-number](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0507-perfect-number/) | Easy |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
