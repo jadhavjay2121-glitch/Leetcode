@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2239-find-closest-number-to-zero](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/2239-find-closest-number-to-zero/) | Easy |
 | [3978-unique-middle-element](https://github.com/jadhavjay2121-glitch/Leetcode/tree/main/3978-unique-middle-element/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
