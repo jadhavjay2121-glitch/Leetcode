@@ -1,6 +1,6 @@
 class Solution {
-    int large=Integer.MIN_VALUE;
-    int second=Integer.MIN_VALUE;
+    int large=-1;
+    int second=-1;
     public int secondHighest(String s) {
         for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
@@ -16,12 +16,9 @@ class Solution {
             }
 
         }
-        if(second==Integer.MIN_VALUE){
-            return -1;
-        }
-        else{
+        
             return second;
-        }
+        
 
         
     }
